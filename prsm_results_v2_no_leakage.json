@@ -1,0 +1,166 @@
+{
+  "prsm": {
+    "accuracy": 87.1,
+    "precision": 74.7,
+    "recall": 70.7,
+    "f1": 72.7,
+    "auc_roc": 0.9033,
+    "fpr": 7.7
+  },
+  "lstm_only": {
+    "accuracy": 73.1,
+    "precision": 37.0,
+    "recall": 15.4,
+    "f1": 21.8,
+    "auc_roc": 0.4906,
+    "fpr": 8.4
+  },
+  "ae_only": {
+    "accuracy": 86.2,
+    "precision": 75.1,
+    "recall": 64.5,
+    "f1": 69.4,
+    "auc_roc": 0.851,
+    "fpr": 6.8
+  },
+  "unweighted": {
+    "accuracy": 82.9,
+    "precision": 67.0,
+    "recall": 58.1,
+    "f1": 62.2,
+    "auc_roc": 0.8285,
+    "fpr": 9.2
+  },
+  "best_single": {
+    "accuracy": 84.2,
+    "precision": 63.7,
+    "recall": 80.7,
+    "f1": 71.2,
+    "auc_roc": 0.8532,
+    "fpr": 14.7
+  },
+  "best_single_name": "D6",
+  "per_attack": {
+    "Bot": {
+      "det_rate": 60.9,
+      "count": 983,
+      "prsm_mean": 0.348
+    },
+    "DDoS": {
+      "det_rate": 71.0,
+      "count": 64014,
+      "prsm_mean": 0.602
+    },
+    "DoS GoldenEye": {
+      "det_rate": 54.8,
+      "count": 5147,
+      "prsm_mean": 0.423
+    },
+    "DoS Hulk": {
+      "det_rate": 78.6,
+      "count": 115537,
+      "prsm_mean": 0.681
+    },
+    "DoS Slowhttptest": {
+      "det_rate": 99.2,
+      "count": 2750,
+      "prsm_mean": 0.545
+    },
+    "DoS slowloris": {
+      "det_rate": 64.9,
+      "count": 2898,
+      "prsm_mean": 0.434
+    },
+    "FTP-Patator": {
+      "det_rate": 1.1,
+      "count": 3969,
+      "prsm_mean": 0.198
+    },
+    "Heartbleed": {
+      "det_rate": 100.0,
+      "count": 6,
+      "prsm_mean": 0.578
+    },
+    "Infiltration": {
+      "det_rate": 77.8,
+      "count": 18,
+      "prsm_mean": 0.452
+    },
+    "PortScan": {
+      "det_rate": 66.5,
+      "count": 79465,
+      "prsm_mean": 0.465
+    },
+    "SSH-Patator": {
+      "det_rate": 0.8,
+      "count": 2949,
+      "prsm_mean": 0.171
+    },
+    "Web Attack \ufffd Brute Force": {
+      "det_rate": 0.1,
+      "count": 754,
+      "prsm_mean": 0.129
+    },
+    "Web Attack \ufffd Sql Injection": {
+      "det_rate": 0.0,
+      "count": 11,
+      "prsm_mean": 0.119
+    },
+    "Web Attack \ufffd XSS": {
+      "det_rate": 2.5,
+      "count": 326,
+      "prsm_mean": 0.131
+    }
+  },
+  "ablation": {
+    "D1": {
+      "auc_without": 0.9067,
+      "drop": -0.0034
+    },
+    "D2": {
+      "auc_without": 0.8491,
+      "drop": 0.0542
+    },
+    "D3": {
+      "auc_without": 0.9042,
+      "drop": -0.0009
+    },
+    "D4": {
+      "auc_without": 0.9075,
+      "drop": -0.0042
+    },
+    "D5": {
+      "auc_without": 0.9051,
+      "drop": -0.0018
+    },
+    "D6": {
+      "auc_without": 0.7646,
+      "drop": 0.1387
+    }
+  },
+  "optimal_weights": {
+    "D1": 0.05,
+    "D2": 0.4,
+    "D3": 0.05,
+    "D4": 0.05,
+    "D5": 0.05,
+    "D6": 0.39999999999999997
+  },
+  "threshold": 0.41000000000000025,
+  "run_metadata": {
+    "tensorflow_used": true,
+    "neural_backend": "keras_lstm_and_autoencoder",
+    "monday_rows_used_to_train_neural_channels": 529918,
+    "per_category_cap_applied_at_load_time": "no_cap_full_data",
+    "monday_train_cap_setting": "no_cap_full_data",
+    "grid_search_rows_used": 1150408,
+    "validation_size": 1150408,
+    "test_size": 1150417,
+    "baseline_size": 529918,
+    "total_rows_loaded": 2830743,
+    "grid_search_performed_on": "validation_only",
+    "threshold_selected_on": "validation_only",
+    "reported_metrics_computed_on": "test_only_untouched_by_tuning",
+    "random_seed": 42
+  }
+}
