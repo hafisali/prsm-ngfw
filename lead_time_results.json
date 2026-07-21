@@ -1,0 +1,193 @@
+{
+  "protocol": "test partition only, incidents split at >30min gaps per category; thresholds validation-selected; channels are a sandbox reconstruction (MLP proxy for D2, not the original Keras model)",
+  "summary_vs_equal_weight": {
+    "n_incidents_total": 17,
+    "n_with_both_alerts": 15,
+    "median_lead_min": 0.0,
+    "mean_lead_min": -0.1,
+    "pct_prsm_first_or_equal": 93.3,
+    "comparator_never_alerted": 0,
+    "prsm_missed": 2
+  },
+  "summary_vs_ae_only": {
+    "n_incidents_total": 17,
+    "n_with_both_alerts": 13,
+    "median_lead_min": 0.0,
+    "mean_lead_min": 0.0,
+    "pct_prsm_first_or_equal": 100.0,
+    "comparator_never_alerted": 2,
+    "prsm_missed": 2
+  },
+  "per_incident": [
+    {
+      "category": "Bot",
+      "start": "2017-07-07 10:04:00",
+      "n_flows": 983,
+      "prsm_first": "2017-07-07 10:07:00",
+      "eqw_first": "2017-07-07 10:07:00",
+      "ae_first": "2017-07-07 10:07:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "DDoS",
+      "start": "2017-07-07 03:56:00",
+      "n_flows": 64014,
+      "prsm_first": "2017-07-07 03:56:00",
+      "eqw_first": "2017-07-07 03:56:00",
+      "ae_first": "2017-07-07 03:56:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "DoS GoldenEye",
+      "start": "2017-07-05 11:10:00",
+      "n_flows": 5147,
+      "prsm_first": "2017-07-05 11:10:00",
+      "eqw_first": "2017-07-05 11:10:00",
+      "ae_first": "2017-07-05 11:10:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "DoS Hulk",
+      "start": "2017-07-05 10:43:00",
+      "n_flows": 115537,
+      "prsm_first": "2017-07-05 10:43:00",
+      "eqw_first": "2017-07-05 10:43:00",
+      "ae_first": "2017-07-05 10:43:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "DoS Slowhttptest",
+      "start": "2017-07-05 10:15:00",
+      "n_flows": 2750,
+      "prsm_first": "2017-07-05 10:15:00",
+      "eqw_first": "2017-07-05 10:15:00",
+      "ae_first": "2017-07-05 10:15:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "DoS slowloris",
+      "start": "2017-07-05 02:24:00",
+      "n_flows": 1,
+      "prsm_first": "2017-07-05 02:24:00",
+      "eqw_first": "2017-07-05 02:24:00",
+      "ae_first": null,
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": "comparator_never_alerted"
+    },
+    {
+      "category": "DoS slowloris",
+      "start": "2017-07-05 09:48:00",
+      "n_flows": 2897,
+      "prsm_first": "2017-07-05 09:48:00",
+      "eqw_first": "2017-07-05 09:48:00",
+      "ae_first": "2017-07-05 09:48:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "FTP-Patator",
+      "start": "2017-07-04 09:17:00",
+      "n_flows": 3969,
+      "prsm_first": "2017-07-04 09:20:00",
+      "eqw_first": "2017-07-04 09:19:00",
+      "ae_first": "2017-07-04 09:20:00",
+      "lead_vs_eqw_min": -1.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "Heartbleed",
+      "start": "2017-07-05 03:12:00",
+      "n_flows": 6,
+      "prsm_first": "2017-07-05 03:12:00",
+      "eqw_first": "2017-07-05 03:12:00",
+      "ae_first": "2017-07-05 03:12:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "Infiltration",
+      "start": "2017-07-06 02:19:00",
+      "n_flows": 18,
+      "prsm_first": "2017-07-06 02:30:00",
+      "eqw_first": "2017-07-06 02:30:00",
+      "ae_first": "2017-07-06 02:30:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "PortScan",
+      "start": "2017-07-07 01:05:00",
+      "n_flows": 3,
+      "prsm_first": null,
+      "eqw_first": null,
+      "ae_first": null,
+      "lead_vs_eqw_min": "prsm_missed_incident",
+      "lead_vs_ae_min": "prsm_missed_incident"
+    },
+    {
+      "category": "PortScan",
+      "start": "2017-07-07 01:55:00",
+      "n_flows": 184,
+      "prsm_first": "2017-07-07 02:14:00",
+      "eqw_first": "2017-07-07 02:14:00",
+      "ae_first": "2017-07-07 02:14:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "PortScan",
+      "start": "2017-07-07 02:51:00",
+      "n_flows": 79278,
+      "prsm_first": "2017-07-07 02:51:00",
+      "eqw_first": "2017-07-07 02:51:00",
+      "ae_first": "2017-07-07 02:51:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "SSH-Patator",
+      "start": "2017-07-04 02:09:00",
+      "n_flows": 2949,
+      "prsm_first": "2017-07-04 02:09:00",
+      "eqw_first": "2017-07-04 02:09:00",
+      "ae_first": null,
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": "comparator_never_alerted"
+    },
+    {
+      "category": "Web Attack \u00ef\u00bf\u00bd Brute Force",
+      "start": "2017-07-06 09:16:00",
+      "n_flows": 754,
+      "prsm_first": "2017-07-06 09:18:00",
+      "eqw_first": "2017-07-06 09:18:00",
+      "ae_first": "2017-07-06 09:18:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    },
+    {
+      "category": "Web Attack \u00ef\u00bf\u00bd Sql Injection",
+      "start": "2017-07-06 10:40:00",
+      "n_flows": 11,
+      "prsm_first": null,
+      "eqw_first": "2017-07-06 10:41:00",
+      "ae_first": null,
+      "lead_vs_eqw_min": "prsm_missed_incident",
+      "lead_vs_ae_min": "prsm_missed_incident"
+    },
+    {
+      "category": "Web Attack \u00ef\u00bf\u00bd XSS",
+      "start": "2017-07-06 10:15:00",
+      "n_flows": 326,
+      "prsm_first": "2017-07-06 10:15:00",
+      "eqw_first": "2017-07-06 10:15:00",
+      "ae_first": "2017-07-06 10:15:00",
+      "lead_vs_eqw_min": 0.0,
+      "lead_vs_ae_min": 0.0
+    }
+  ]
+}

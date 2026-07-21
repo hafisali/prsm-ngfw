@@ -1,0 +1,9 @@
+{
+  "accuracy": 78.7,
+  "precision": 61.0,
+  "recall": 33.5,
+  "f1": 43.3,
+  "auc_roc": 0.6705,
+  "fpr": 6.8,
+  "threshold": 0.17
+}
